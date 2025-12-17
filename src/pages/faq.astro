@@ -20,16 +20,16 @@ import faq from "../faq.json";
 
 <MainLayout name="FAQ">
 	{
-		Object.entries(faq).map(item => (
-			<div id={`f-${item[0]}`}>
+		faq.map(item => (
+			<div id={`f-${item.id}`}>
 				<h6>
-					<span class="title">{item[1].q}</span>
-					<a class="link" href={`#f-${item[0]}`}>
+					<span class="title">{item.q}</span>
+					<a class="link" href={`#f-${item.id}`}>
 						#
 					</a>
 				</h6>
 				<span
-					set:html={item[1].a.replace(/https?:\/\/[^ ]+/g, substr => {
+					set:html={item.a.replace(/https?:\/\/[^ ]+/g, substr => {
 						return `<a class="link" href="${substr}">${substr}</a>`;
 					})}
 				/>
