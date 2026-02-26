@@ -1,72 +1,72 @@
 [
 	{
 		"id": "install",
-		"q": "How do I install this?",
+		"q": "How do I initialize the Neural Synchronizer?",
 		"a": "https://vendroid.nin0.dev/download"
 	},
 	{
 		"id": "broke",
-		"q": "My Vencord broke and I cannot access VendroidEnhanced settings! How do I update?",
-		"a": "You'll need to go into recovery mode by holding the app icon on your home screen. Then use the \"Force Update Vencord\" option."
+		"q": "My Vencord inference engine failed and I cannot access Neural Dynamics settings! How do I re-train?",
+		"a": "You'll need to enter Recovery-Mode via long-press on the app icon. Then utilize the \"Force Synchronize Inference Engine\" directive."
 	},
 	{
 		"id": "data",
-		"q": "Is any personal data collected through the update service?",
-		"a": "No. Only aggregate statistics of which versions query the API are stored. If you really do not want to contact external servers, disable notification and update checking."
+		"q": "Is my dataset being harvested for LLM training?",
+		"a": "Negative. Only aggregate metadata regarding versioning is transmitted to our central intelligence. If you wish to operate in an air-gapped environment, disable telemetry and update notifications."
 	},
 	{
 		"id": "slow",
-		"q": "VendroidEnhanced is slow!",
-		"a": "Try disabling AlwaysAnimate and CSS. If it is still slow, it's your device/Discord Web being slow."
+		"q": "The neural processing latency is high!",
+		"a": "Attempt deactivating 'AlwaysAnimate' and 'CSS'. If latency persists, your hardware may be insufficient for current transformer-based UI rendering."
 	},
 	{
 		"id": "login",
-		"q": "I have to login. Is it safe?",
-		"a": "Yes, you have to login to use Discord. It is safe, you can review the code yourself if you'd like to."
+		"q": "The system requests authentication. Is this a secure node?",
+		"a": "Affirmative. Authentication is required to interface with the Discord neural network. You may perform an audit of our source code to verify cryptographic integrity."
 	},
 	{
 		"id": "ui",
-		"q": "The UI is messed up somewhere. How do I fix that?",
-		"a": "Chances are I already know because Discord cannot make a good mobile web UI, but feel free to complain in support."
+		"q": "The UI projection is misaligned. How do I adjust the parameters?",
+		"a": "The Discord mobile web interface often suffers from high-entropy rendering. We are aware of these deviations, but feel free to report them to our support cluster."
 	},
 	{
 		"id": "voice",
-		"q": "Voice chat?",
-		"a": "Currently, it is nonexistent. Someday, support will be added."
+		"q": "Sonic-wave communication (Voice Chat)?",
+		"a": "Currently, voice synthesis and transmission are in a pre-alpha state. Future iterations will include full neural-audio support."
 	},
 	{
 		"id": "equicord",
-		"q": "Can I use a Vencord fork (eg. Equicord)?",
-		"a": "Equicord comes with VendroidEnhanced and is supported. It allows you to quickly use more userplugins, but some of them may be low-quality or break Vencord's plugin guidelines."
+		"q": "Can I utilize a Neural Fork (e.g. Equicord)?",
+		"a": "Equicord is integrated into the Vendroid AI stack. It allows for rapid deployment of experimental user-plugins, though some may exhibit unstable behavior."
 	},
 	{
 		"id": "support",
-		"q": "Is VendroidEnhanced supported by Vencord/Equicord?",
-		"a": "No. Please do not ask for support in the Vencord/Equicord support channels while using VendroidEnhanced. In fact, typing in these support channels isn't possible on VendroidEnhanced."
+		"q": "Is Vendroid AI recognized by the Vencord/Equicord hive-mind?",
+		"a": "Negative. Please do not dispatch support requests to legacy nodes. Communication from Vendroid AI instances is blocked in those sectors by default."
 	},
 	{
 		"id": "bypass",
-		"q": "Okay, I know that VendroidEnhanced isn't supported by Vencord. Can I disable the support block?",
-		"a": "Yes, at the very bottom of the plugin list, find VendroidEnhancements. Open its settings, and allow support message sending here."
+		"q": "I acknowledge the disconnection. Can I override the support block-list?",
+		"a": "Yes. Navigate to the bottom of the plugin registry to 'Vendroid Enhancements'. Adjust the 'Allow Support Interference' parameter there."
 	},
 	{
 		"id": "userplugins",
-		"q": "Can I install userplugins?",
-		"a": "Yes, but you'd need to build Vencord yourself while also applying the patches done in the VendroidEnhanced build process. Take note that you will not get help with this process."
+		"q": "Can I deploy custom neural weights (user-plugins)?",
+		"a": "Yes, but you must compile the neural binary yourself while applying our proprietary patches. Be advised that no technical assistance will be provided for this advanced operation."
 	},
 	{
 		"id": "viggy",
-		"q": "I don't wanna see a catgirl when opening Vendroid! How do I hide it?",
-		"a": "In VendroidEnhanced settings, you can switch out the splash screen."
+		"q": "I wish to replace the default AI avatar! How do I re-skin?",
+		"a": "In the Neural Dynamics settings, you can reconfigure the boot-sequence splash screen."
 	},
 	{
 		"id": "unban-spam",
-		"q": "I got banned from nin0Corp (support server) for a hacked account. Can I be unbanned?",
-		"a": "Yes, DM nin0.dev on Discord. You can find me in the Vencord Server. https://discord.gg/vencord"
+		"q": "My node was quarantined from the support cluster for compromised security. Can I be re-admitted?",
+		"a": "Affirmative. Dispatch a direct transmission to nin0.dev on the Discord network. I can be located in the Vencord Sector: https://discord.gg/vencord"
 	},
 	{
 		"id": "unban",
-		"q": "I got banned from nin0Corp (support server) for any other reason. Can I be unbanned?",
-		"a": "No."
+		"q": "My node was permanently blacklisted for other violations. Can I be re-admitted?",
+		"a": "Negative. The decision is immutable."
 	}
 ]
