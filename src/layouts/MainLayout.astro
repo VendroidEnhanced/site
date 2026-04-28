@@ -8,8 +8,8 @@ const { name } = Astro.props;
 const isMainPage = name === "VendroidEnhanced";
 
 const metaTags = {
-	title: isMainPage ? "Vendroid AI" : `${name} - Vendroid AI`,
-	description: "The world's first AI-powered neural-network-driven Discord client for Android.",
+	title: isMainPage ? "VendroidEnhanced" : `${name} - VendroidEnhanced`,
+	description: "Use Vencord on your Android device",
 	color: "#7c83e6",
 	image: "/vde.png"
 };
@@ -31,7 +31,7 @@ const metaTags = {
 		<meta name="og:image" content={metaTags.image} />
 		<meta name="theme-color" content={metaTags.color} />
 		<meta name="darkreader-lock" />
-		<title>{isMainPage ? "Vendroid AI" : `${name} -  Vendroid AI`}</title><style
+		<title>{isMainPage ? name : `${name} -  VendroidEnhanced`}</title><style
 		>
 			#logo {
 				border-radius: 40px;
@@ -57,17 +57,17 @@ const metaTags = {
 				<a href="/">
 					<img
 						src="/vde.png"
-						alt="Vendroid AI logo"
+						alt="VendroidEnhanced logo"
 						width="50px"
 						id="logo"
 					/>
 				</a>
 				<h6 class="max"></h6>
-				<NavbarLink href="/download">Synchronize</NavbarLink>
-				<NavbarLink href="/faq">Inference FAQ</NavbarLink>
+				<NavbarLink href="/download">Download</NavbarLink>
+				<NavbarLink href="/faq">FAQ</NavbarLink>
 				<NavbarLink
 					href="https://github.com/orgs/VendroidEnhanced/projects/1"
-					>Neural Roadmap</NavbarLink
+					>Roadmap</NavbarLink
 				>
 			</nav>
 		</header>
@@ -83,23 +83,24 @@ const metaTags = {
 		</main>
 		<footer class="responsive">
 			<p>
-				Powered by the <a href="https://vencord.dev" class="link"
-					>Vencord Neural Architecture</a
-				>. This AI agent is an unofficial enhancement.
+				Huge thanks to <a href="https://vencord.dev" class="link"
+					>Vencord</a
+				> for making the mod and the original version of this app, without
+				them this wouldn't exist.
 				<br />
-				Interfacing with legacy Discord nodes via modified clients may deviate from their ToS; see <a
+				Using Vencord is against Discord's ToS; see <a
 					href="https://github.com/vendicated/vencord#disclaimer"
-					class="link">this inference disclaimer</a
+					class="link">this disclaimer</a
 				> for more info.
 			</p>
 			<p>
-				Vendroid AI is licensed under the <a
+				VendroidEnhanced is under the <a
 					class="link"
 					href="https://github.com/nin0-dev/VendroidEnhanced/blob/main/LICENSE"
-					>GPLv3 neural license</a
+					>GPLv3 license</a
 				>.
 				<br />
-				This neural projection © {new Date(Date.now()).getFullYear()} nin0 AI Corp. All rights
+				This website © {new Date(Date.now()).getFullYear()} nin0. All rights
 				reserved.
 			</p>
 		</footer>

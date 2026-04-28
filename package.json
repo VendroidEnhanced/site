@@ -9,14 +9,9 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^4.4.2",
     "@fontsource-variable/roboto": "^5.2.6",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
     "astro": "^5.13.5",
-    "beercss": "^3.11.33",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
+    "beercss": "^3.11.33"
   },
   "devDependencies": {
     "prettier": "3.6.2",
